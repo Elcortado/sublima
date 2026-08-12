@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUBLIMA — Diseños que te representan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cream': '#F5F0E8',
+                        'cream-dark': '#E8E0D4',
+                        'magenta': '#E5157D',
+                        'blue-accent': '#1E88E5',
+                        'violet-accent': '#7C3AED',
+                        'green-accent': '#10B981',
+                        'navy': '#12121F',
+                    },
+                    fontFamily: {
+                        'brush': ['"Permanent Marker"', 'cursive'],
+                        'display': ['"Bangers"', 'cursive'],
+                        'body': ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F5F0E8;
+            background-image: 
+                radial-gradient(circle at 2% 2%, rgba(229, 21, 125, 0.04) 0%, transparent 50%),
+                radial-gradient(circle at 98% 5%, rgba(30, 136, 229, 0.04) 0%, transparent 50%),
+                radial-gradient(circle at 95% 95%, rgba(229, 21, 125, 0.03) 0%, transparent 40%),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4c8b8' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Paint splatter decorations */
+        .paint-splatter {
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            filter: blur(40px);
+            opacity: 0.35;
+            pointer-events: none;
+        }
+        .paint-splatter.magenta {
+            background: radial-gradient(circle, #E5157D 0%, transparent 70%);
+        }
+        .paint-splatter.blue {
+            background: radial-gradient(circle, #1E88E5 0%, transparent 70%);
+        }
+
+        /* Brush stroke underline effect */
+        .brush-underline {
+            position: relative;
+            display: inline-block;
+        }
+        .brush-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: -5%;
+            width: 110%;
+            height: 12px;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12'%3E%3Cpath d='M0 6 Q 25 0, 50 6 T 100 6 T 150 6 T 200 6' stroke='%23E5157D' stroke-width='8' fill='none' stroke-linecap='round' opacity='0.7'/%3E%3C/svg%3E") no-repeat center;
+            background-size: 100% 100%;
+            transform: rotate(-1deg);
+        }
+
+        /* Floating badge animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(3deg); }
+            50% { transform: translateY(-12px) rotate(3deg); }
+        }
+        .float-animation {
+            animation: float 4s ease-in-out infinite;
+        }
+
+        /* Scroll reveal animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+
+        /* Product card hover */
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-8px) rotate(0.5deg);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        }
+
+        /* WhatsApp button pulse */
+        @keyframes pulse-green {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+        }
+        .whatsapp-pulse {
+            animation: pulse-green 2s infinite;
+        }
+
+        /* Hand-drawn border effect */
+        .hand-drawn-border {
+            border: 3px solid #12121F;
+            border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F5F0E8;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #12121F;
+            border-radius: 5px;
+        }
+
+        /* Hero title texture */
+        .hero-title {
+            font-family: 'Bangers', cursive;
+            letter-spacing: 0.08em;
+            text-shadow: 
+                3px 3px 0px rgba(0,0,0,0.15),
+                -1px -1px 0px rgba(255,255,255,0.3);
+        }
+
+        /* SVG Icons */
+        .icon-circle {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: #12121F;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .icon-circle svg {
+            width: 32px;
+            height: 32px;
+            fill: white;
+        }
+
+        /* Mobile optimizations */
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 4rem !important;
+                line-height: 1 !important;
+            }
+            .paint-splatter {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body class="text-navy overflow-x-hidden">
+
+    <!-- ============ HERO ============ -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center px-4 py-20 overflow-hidden">
+        <!-- Paint splatters -->
+        <div class="paint-splatter magenta top-0 left-0 -translate-x-1/4 -translate-y-1/4"></div>
+        <div class="paint-splatter blue top-10 right-0 translate-x-1/4"></div>
+        <div class="paint-splatter magenta bottom-20 right-10 opacity-20"></div>
+        
+        <!-- Floating badge -->
+        <div class="float-animation absolute top-8 right-4 md:top-16 md:right-12 lg:right-20 z-10">
+            <div class="w-28 h-28 md:w-36 md:h-36 rounded-full bg-magenta text-white flex items-center justify-center text-center p-3 shadow-xl hand-drawn-border transform rotate-3">
+                <span class="font-brush text-sm md:text-base leading-tight">Diseños únicos<br>para cada<br>momento</span>
+            </div>
+        </div>
+
+        <div class="text-center z-10 max-w-4xl mx-auto">
+            <h1 class="hero-title text-7xl md:text-8xl lg:text-9xl text-navy mb-4 reveal">SUBLIMA</h1>
+            
+            <p class="font-brush text-2xl md:text-3xl lg:text-4xl text-navy mb-6 reveal reveal-delay-1">
+                Diseños que te representan
+            </p>
+            
+            <p class="text-lg md:text-xl lg:text-2xl text-navy/80 mb-10 max-w-xl mx-auto reveal reveal-delay-2 font-body">
+                Personalizamos <span class="font-brush text-magenta text-2xl md:text-3xl brush-underline">TODO</span> lo que imaginás
+            </p>
+            
+            <a href="https://wa.me/543725571155?text=Hola%20SUBLIMA%21%20Quer%C3%ADa%20pedir%20un%20presupuesto%20para..." 
+               target="_blank"
+               class="inline-flex items-center gap-3 bg-[#25D366] text-white font-body font-bold text-lg md:text-xl px-8 py-4 rounded-full shadow-lg hover:bg-[#128C7E] transition-all duration-300 whatsapp-pulse reveal reveal-delay-3">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-9.761c-3.867 0-7 3.134-7 7 0 1.381.402 2.662 1.094 3.748L5.18 19.293l3.333-.88c1.062.58 2.275.91 3.559.91 3.866 0 7-3.134 7-7s-3.134-7-7-7m0 12.5c-1.174 0-2.267-.35-3.186-.953l-.228-.143-2.366.621.632-2.307-.148-.235c-.686-1.09-1.09-2.374-1.09-3.748 0-3.033 2.467-5.5 5.5-5.5s5.5 2.467 5.5 5.5-2.467 5.5-5.5 5.5"/>
+                </svg>
+                Pedí tu presupuesto por WhatsApp
+            </a>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-navy/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ============ PRODUCTOS ============ -->
+    <section class="py-16 md:py-24 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-display text-4xl md:text-5xl lg:text-6xl text-center text-navy mb-4 reveal">
+                Nuestros productos
+            </h2>
+            <div class="w-32 h-2 bg-magenta mx-auto mb-12 rounded-full reveal transform -rotate-2"></div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                <!-- Tazas -->
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg border-2 border-magenta/20 reveal reveal-delay-1">
+                    <div class="h-48 bg-gradient-to-br from-magenta/10 to-magenta/5 flex items-center justify-center relative">
+                        <div class="icon-circle absolute top-4 right-4">
+                            <svg viewBox="0 0 24 24"><path d="M18.5 3H6c-1.1 0-2 .9-2 2v5.71c0 3.83 2.95 7.18 6.78 7.29 3.96.12 7.22-3.06 7.22-7v-1h.5c1.93 0 3.5-1.57 3.5-3.5S20.43 3 18.5 3zM16 8.99c0 2.2-1.8 3.99-3.99 3.99-2.2 0-4-1.8-4-4V5h8v3.99zm2.5-1.99h-1v-2h1c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5z"/></svg>
+                        </div>
+                        <span class="font-brush text-magenta/30 text-6xl">TAZAS</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-2xl text-navy mb-2">Tazas</h3>
+                        <p class="text-navy/70 text-sm md:text-base">Para cada momento especial</p>
+                        <div class="mt-4 w-full h-1 bg-magenta rounded-full"></div>
+                    </div>
+                </div>
+
+                <!-- Remeras -->
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg border-2 border-blue-accent/20 reveal reveal-delay-2">
+                    <div class="h-48 bg-gradient-to-br from-blue-accent/10 to-blue-accent/5 flex items-center justify-center relative">
+                        <div class="icon-circle absolute top-4 right-4">
+                            <svg viewBox="0 0 24 24"><path d="M12 2l-4 4-4-4H2v8h2l4 4 4-4 4 4 4-4h2V2h-2l-4 4-4-4zm0 12c-2.21 0-4 1.79-4 4v4h8v-4c0-2.21-1.79-4-4-4z"/></svg>
+                        </div>
+                        <span class="font-brush text-blue-accent/30 text-5xl">REMERAS</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-2xl text-navy mb-2">Remeras</h3>
+                        <p class="text-navy/70 text-sm md:text-base">Tu estilo, tu diseño</p>
+                        <div class="mt-4 w-full h-1 bg-blue-accent rounded-full"></div>
+                    </div>
+                </div>
+
+                <!-- Vasos térmicos -->
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg border-2 border-violet-accent/20 reveal reveal-delay-3">
+                    <div class="h-48 bg-gradient-to-br from-violet-accent/10 to-violet-accent/5 flex items-center justify-center relative">
+                        <div class="icon-circle absolute top-4 right-4">
+                            <svg viewBox="0 0 24 24"><path d="M3 2l2.01 18.23C5.13 21.23 5.97 22 7 22h10c1.03 0 1.87-.77 1.99-1.77L21 2H3zm9 14c-1.66 0-3-1.34-3-3 0-2 3-5.4 3-5.4S15 11 15 13c0 1.66-1.34 3-3 3zm6.33-8H5.67l-.44-4h13.53l-.43 4z"/></svg>
+                        </div>
+                        <span class="font-brush text-violet-accent/30 text-4xl text-center leading-tight">VASOS<br>TÉRMICOS</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-2xl text-navy mb-2">Vasos térmicos</h3>
+                        <p class="text-navy/70 text-sm md:text-base">Llevá tu diseño a donde vayas</p>
+                        <div class="mt-4 w-full h-1 bg-violet-accent rounded-full"></div>
+                    </div>
+                </div>
+
+                <!-- Gorras -->
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg border-2 border-green-accent/20 reveal reveal-delay-4">
+                    <div class="h-48 bg-gradient-to-br from-green-accent/10 to-green-accent/5 flex items-center justify-center relative">
+                        <div class="icon-circle absolute top-4 right-4">
+                            <svg viewBox="0 0 24 24"><path d="M20 12v-2h-2V8c0-2.21-1.79-4-4-4H6c-2.21 0-4 1.79-4 4v2H0v2h2v2c0 2.21 1.79 4 4 4h12c2.21 0 4-1.79 4-4v-2h2zm-8 6c-1.1 0-2-.9-2-2h4c0 1.1-.9 2-2 2zm6-6H6V8c0-1.1.9-2 2-2h8c1.1 0 2 .9 2 2v4z"/></svg>
+                        </div>
+                        <span class="font-brush text-green-accent/30 text-6xl">GORRAS</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-display text-2xl text-navy mb-2">Gorras</h3>
+                        <p class="text-navy/70 text-sm md:text-base">Completá tu look con tu estilo</p>
+                        <div class="mt-4 w-full h-1 bg-green-accent rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ POR QUÉ ELEGIRNOS ============ -->
+    <section class="py-16 md:py-20 bg-navy text-white relative overflow-hidden">
+        <!-- Decorative paint splatters -->
+        <div class="paint-splatter magenta top-0 left-10 opacity-10"></div>
+        <div class="paint-splatter blue bottom-0 right-10 opacity-10"></div>
+        
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="font-display text-3xl md:text-4xl lg:text-5xl text-center mb-12 reveal">
+                ¿Por qué elegirnos?
+            </h2>
+            
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                <!-- Colores intensos -->
+                <div class="text-center reveal reveal-delay-1">
+                    <div class="w-16 h-16 md:w-20 md:h-20 mx-auto mb-4 bg-white/10 rounded-full flex items-center justify-center hand-drawn-border">
+                        <svg class="w-8 h-8 md:w-10 md:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg md:text-xl mb-2">Colores intensos</h3>
+                    <p class="text-white/70 text-sm md:text-base">Que no se desvanecen con el tiempo</p>
+                </div>
+
+                <!-- Duraderos -->
+                <div class="text-center reveal reveal-delay-2">
+                    <div class="w-16 h-16 md:w-20 md:h-20 mx-auto mb-4 bg-white/10 rounded-full flex items-center justify-center hand-drawn-border">
+                        <svg class="w-8 h-8 md:w-10 md:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg md:text-xl mb-2">Duraderos y resistentes</h3>
+                    <p class="text-white/70 text-sm md:text-base">Para que duren años, no días</p>
+                </div>
+
+                <!-- Excelente calidad -->
+                <div class="text-center reveal reveal-delay-3">
+                    <div class="w-16 h-16 md:w-20 md:h-20 mx-auto mb-4 bg-white/10 rounded-full flex items-center justify-center hand-drawn-border">
+                        <svg class="w-8 h-8 md:w-10 md:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg md:text-xl mb-2">Excelente calidad</h3>
+                    <p class="text-white/70 text-sm md:text-base">Materiales premium seleccionados</p>
+                </div>
+
+                <!-- Atención personalizada -->
+                <div class="text-center reveal reveal-delay-4">
+                    <div class="w-16 h-16 md:w-20 md:h-20 mx-auto mb-4 bg-white/10 rounded-full flex items-center justify-center hand-drawn-border">
+                        <svg class="w-8 h-8 md:w-10 md:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-lg md:text-xl mb-2">Atención personalizada</h3>
+                    <p class="text-white/70 text-sm md:text-base">Te escuchamos en cada detalle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PARA EMPRESAS ============ -->
+    <section class="py-16 md:py-24 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block bg-blue-accent/10 rounded-full px-6 py-2 mb-6 reveal">
+                <span class="font-brush text-blue-accent text-lg">Lado B2B</span>
+            </div>
+            
+            <h2 class="font-display text-3xl md:text-4xl lg:text-5xl text-navy mb-6 reveal">
+                Para empresas y emprendimientos
+            </h2>
+            
+            <p class="text-lg md:text-xl text-navy/80 mb-8 max-w-2xl mx-auto reveal reveal-delay-1">
+                ¿Necesitás merchandising corporativo, regalos empresariales o productos para eventos? 
+                Hacemos pedidos por mayor con precios especiales. Desde 10 unidades, diseñamos y estampamos todo lo que necesites para que tu marca brille.
+            </p>
+            
+            <a href="https://wa.me/543725571155?text=Hola%20SUBLIMA%21%20Soy%20de%20una%20empresa%20y%20quiero%20consultar%20por%20pedidos%20empresariales..." 
+               target="_blank"
+               class="inline-flex items-center gap-2 bg-navy text-white font-body font-semibold text-base md:text-lg px-8 py-4 rounded-full shadow-lg hover:bg-navy/90 transition-all duration-300 reveal reveal-delay-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+                Consultá por pedidos empresariales
+            </a>
+        </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="py-16 md:py-24 px-4 bg-gradient-to-b from-cream to-cream-dark relative">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="font-brush text-3xl md:text-4xl lg:text-5xl text-navy mb-8 leading-tight reveal">
+                Hacé realidad tus ideas,<br>nosotros las estampamos
+            </h2>
+            
+            <a href="https://wa.me/543725571155?text=Hola%20SUBLIMA%21%20Tengo%20una%20idea%20para%20estampar..." 
+               target="_blank"
+               class="inline-flex items-center gap-3 bg-[#25D366] text-white font-body font-bold text-xl md:text-2xl px-10 py-5 rounded-full shadow-xl hover:bg-[#128C7E] transition-all duration-300 whatsapp-pulse mb-8 reveal reveal-delay-1">
+                <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-9.761c-3.867 0-7 3.134-7 7 0 1.381.402 2.662 1.094 3.748L5.18 19.293l3.333-.88c1.062.58 2.275.91 3.559.91 3.866 0 7-3.134 7-7s-3.134-7-7-7m0 12.5c-1.174 0-2.267-.35-3.186-.953l-.228-.143-2.366.621.632-2.307-.148-.235c-.686-1.09-1.09-2.374-1.09-3.748 0-3.033 2.467-5.5 5.5-5.5s5.5 2.467 5.5 5.5-2.467 5.5-5.5 5.5"/>
+                </svg>
+                Escribinos al 372 557 1155
+            </a>
+            
+            <div class="flex items-center justify-center gap-2 text-navy/70 mt-6 reveal reveal-delay-2">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+                <span class="font-body text-base md:text-lg">Resistencia, Chaco</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bg-navy text-white py-12 md:py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <!-- Features -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="flex items-center gap-4 justify-center md:justify-start">
+                    <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/>
+                        </svg>
+                    </div>
+                    <span class="text-sm md:text-base text-white/80">Entregas a domicilio en Resistencia</span>
+                </div>
+                
+                <div class="flex items-center gap-4 justify-center md:justify-start">
+                    <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/>
+                        </svg>
+                    </div>
+                    <span class="text-sm md:text-base text-white/80">Ideal para regalos, eventos y emprendimientos</span>
+                </div>
+                
+                <div class="flex items-center gap-4 justify-center md:justify-start">
+                    <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                        </svg>
+                    </div>
+                    <span class="text-sm md:text-base text-white/80">Trabajamos con los mejores materiales</span>
+                </div>
+            </div>
+            
+            <!-- Social placeholders -->
+            <div class="flex justify-center gap-6 mb-8">
+                <a href="#" class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-magenta transition-colors duration-300" aria-label="Instagram">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                    </svg>
+                </a>
+                <a href="#" class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-accent transition-colors duration-300" aria-label="Facebook">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                </a>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="text-center border-t border-white/10 pt-8">
+                <p class="text-white/60 text-sm md:text-base">
+                    © SUBLIMA 2026 – Resistencia, Chaco
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ FLOATING WHATSAPP BUTTON ============ -->
+    <a href="https://wa.me/543725571155?text=Hola%20SUBLIMA%21%20Quer%C3%ADa%20hacer%20una%20consulta..." 
+       target="_blank"
+       class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] text-white rounded-full shadow-2xl flex items-center justify-center hover:bg-[#128C7E] transition-all duration-300 whatsapp-pulse"
+       aria-label="WhatsApp">
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-9.761c-3.867 0-7 3.134-7 7 0 1.381.402 2.662 1.094 3.748L5.18 19.293l3.333-.88c1.062.58 2.275.91 3.559.91 3.866 0 7-3.134 7-7s-3.134-7-7-7m0 12.5c-1.174 0-2.267-.35-3.186-.953l-.228-.143-2.366.621.632-2.307-.148-.235c-.686-1.09-1.09-2.374-1.09-3.748 0-3.033 2.467-5.5 5.5-5.5s5.5 2.467 5.5 5.5-2.467 5.5-5.5 5.5"/>
+        </svg>
+    </a>
+
+    <!-- ============ SCROLL REVEAL SCRIPT ============ -->
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    // Optionally unobserve after animation
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with .reveal class
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Trigger hero animations immediately
+        document.querySelectorAll('.reveal').forEach((el, index) => {
+            if (el.closest('section') === document.querySelector('section')) {
+                setTimeout(() => {
+                    el.classList.add('active');
+                }, index * 150);
+            }
+        });
+    </script>
+</body>
+</html>
