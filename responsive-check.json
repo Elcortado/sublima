@@ -1,0 +1,835 @@
+[
+  {
+    "width": 360,
+    "result": {
+      "buttons": [
+        {
+          "className": "",
+          "fits": false,
+          "rect": {
+            "left": 480,
+            "right": 657
+          },
+          "text": "Pedí tu presupuesto",
+          "viewportWidth": 360,
+          "width": 177
+        },
+        {
+          "className": "btn-hero",
+          "fits": true,
+          "rect": {
+            "left": 24,
+            "right": 321
+          },
+          "text": "Pedí tu presupuesto por WhatsApp",
+          "viewportWidth": 360,
+          "width": 297
+        },
+        {
+          "className": "btn-empresas",
+          "fits": true,
+          "rect": {
+            "left": 32,
+            "right": 313
+          },
+          "text": "Consultar precios mayoristas",
+          "viewportWidth": 360,
+          "width": 281
+        },
+        {
+          "className": "btn-contacto",
+          "fits": true,
+          "rect": {
+            "left": 103,
+            "right": 242
+          },
+          "text": "Iniciar chat",
+          "viewportWidth": 360,
+          "width": 138
+        }
+      ],
+      "hasHorizontalOverflow": false,
+      "heroOverlay": "rgba(244, 239, 228, 0.46)",
+      "overflowing": [
+        {
+          "className": "nav-links",
+          "display": "flex",
+          "left": 448,
+          "right": 689,
+          "tag": "ul",
+          "text": "Inicio Productos Empresas Beneficios Contacto Pedí tu presupuesto",
+          "width": 241
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 480,
+          "right": 528,
+          "tag": "li",
+          "text": "Inicio",
+          "width": 48
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 480,
+          "right": 528,
+          "tag": "a",
+          "text": "Inicio",
+          "width": 48
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 480,
+          "right": 571,
+          "tag": "li",
+          "text": "Productos",
+          "width": 91
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 480,
+          "right": 571,
+          "tag": "a",
+          "text": "Productos",
+          "width": 91
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 480,
+          "right": 569,
+          "tag": "li",
+          "text": "Empresas",
+          "width": 89
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 480,
+          "right": 569,
+          "tag": "a",
+          "text": "Empresas",
+          "width": 89
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 480,
+          "right": 572,
+          "tag": "li",
+          "text": "Beneficios",
+          "width": 92
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 480,
+          "right": 572,
+          "tag": "a",
+          "text": "Beneficios",
+          "width": 92
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 480,
+          "right": 564,
+          "tag": "li",
+          "text": "Contacto",
+          "width": 84
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 480,
+          "right": 564,
+          "tag": "a",
+          "text": "Contacto",
+          "width": 84
+        },
+        {
+          "className": "nav-cta",
+          "display": "list-item",
+          "left": 480,
+          "right": 657,
+          "tag": "li",
+          "text": "Pedí tu presupuesto",
+          "width": 177
+        },
+        {
+          "className": "",
+          "display": "inline-block",
+          "left": 480,
+          "right": 657,
+          "tag": "a",
+          "text": "Pedí tu presupuesto",
+          "width": 177
+        },
+        {
+          "className": "splatter s1",
+          "display": "block",
+          "left": -80,
+          "right": 200,
+          "tag": "div",
+          "text": "",
+          "width": 280
+        },
+        {
+          "className": "splatter s2",
+          "display": "block",
+          "left": 185,
+          "right": 405,
+          "tag": "div",
+          "text": "",
+          "width": 220
+        },
+        {
+          "className": "splatter s4",
+          "display": "block",
+          "left": 155,
+          "right": 415,
+          "tag": "div",
+          "text": "",
+          "width": 260
+        },
+        {
+          "className": "splatter s3",
+          "display": "block",
+          "left": -60,
+          "right": 190,
+          "tag": "div",
+          "text": "",
+          "width": 250
+        }
+      ],
+      "productLinks": [
+        {
+          "href": "#",
+          "label": "Ver tazas en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver remeras en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver vasos en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver gorras en la tienda virtual",
+          "tag": "a"
+        }
+      ],
+      "scrollWidth": 345,
+      "videoOpacity": "1",
+      "viewportWidth": 360
+    }
+  },
+  {
+    "width": 390,
+    "result": {
+      "buttons": [
+        {
+          "className": "",
+          "fits": false,
+          "rect": {
+            "left": 519,
+            "right": 717
+          },
+          "text": "Pedí tu presupuesto",
+          "viewportWidth": 390,
+          "width": 198
+        },
+        {
+          "className": "btn-hero",
+          "fits": true,
+          "rect": {
+            "left": 26,
+            "right": 349
+          },
+          "text": "Pedí tu presupuesto por WhatsApp",
+          "viewportWidth": 390,
+          "width": 323
+        },
+        {
+          "className": "btn-empresas",
+          "fits": true,
+          "rect": {
+            "left": 41,
+            "right": 334
+          },
+          "text": "Consultar precios mayoristas",
+          "viewportWidth": 390,
+          "width": 293
+        },
+        {
+          "className": "btn-contacto",
+          "fits": true,
+          "rect": {
+            "left": 118,
+            "right": 257
+          },
+          "text": "Iniciar chat",
+          "viewportWidth": 390,
+          "width": 138
+        }
+      ],
+      "hasHorizontalOverflow": false,
+      "heroOverlay": "rgba(244, 239, 228, 0.46)",
+      "overflowing": [
+        {
+          "className": "nav-links",
+          "display": "flex",
+          "left": 487,
+          "right": 749,
+          "tag": "ul",
+          "text": "Inicio Productos Empresas Beneficios Contacto Pedí tu presupuesto",
+          "width": 262
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 519,
+          "right": 567,
+          "tag": "li",
+          "text": "Inicio",
+          "width": 48
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 519,
+          "right": 567,
+          "tag": "a",
+          "text": "Inicio",
+          "width": 48
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 519,
+          "right": 610,
+          "tag": "li",
+          "text": "Productos",
+          "width": 91
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 519,
+          "right": 610,
+          "tag": "a",
+          "text": "Productos",
+          "width": 91
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 519,
+          "right": 608,
+          "tag": "li",
+          "text": "Empresas",
+          "width": 89
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 519,
+          "right": 608,
+          "tag": "a",
+          "text": "Empresas",
+          "width": 89
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 519,
+          "right": 611,
+          "tag": "li",
+          "text": "Beneficios",
+          "width": 92
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 519,
+          "right": 611,
+          "tag": "a",
+          "text": "Beneficios",
+          "width": 92
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 519,
+          "right": 603,
+          "tag": "li",
+          "text": "Contacto",
+          "width": 84
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 519,
+          "right": 603,
+          "tag": "a",
+          "text": "Contacto",
+          "width": 84
+        },
+        {
+          "className": "nav-cta",
+          "display": "list-item",
+          "left": 519,
+          "right": 717,
+          "tag": "li",
+          "text": "Pedí tu presupuesto",
+          "width": 198
+        },
+        {
+          "className": "",
+          "display": "inline-block",
+          "left": 519,
+          "right": 717,
+          "tag": "a",
+          "text": "Pedí tu presupuesto",
+          "width": 198
+        },
+        {
+          "className": "splatter s1",
+          "display": "block",
+          "left": -80,
+          "right": 200,
+          "tag": "div",
+          "text": "",
+          "width": 280
+        },
+        {
+          "className": "splatter s2",
+          "display": "block",
+          "left": 215,
+          "right": 435,
+          "tag": "div",
+          "text": "",
+          "width": 220
+        },
+        {
+          "className": "splatter s4",
+          "display": "block",
+          "left": 185,
+          "right": 445,
+          "tag": "div",
+          "text": "",
+          "width": 260
+        },
+        {
+          "className": "splatter s3",
+          "display": "block",
+          "left": -60,
+          "right": 190,
+          "tag": "div",
+          "text": "",
+          "width": 250
+        }
+      ],
+      "productLinks": [
+        {
+          "href": "#",
+          "label": "Ver tazas en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver remeras en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver vasos en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver gorras en la tienda virtual",
+          "tag": "a"
+        }
+      ],
+      "scrollWidth": 375,
+      "videoOpacity": "1",
+      "viewportWidth": 390
+    }
+  },
+  {
+    "width": 768,
+    "result": {
+      "buttons": [
+        {
+          "className": "",
+          "fits": false,
+          "rect": {
+            "left": 1237,
+            "right": 1463
+          },
+          "text": "Pedí tu presupuesto",
+          "viewportWidth": 768,
+          "width": 226
+        },
+        {
+          "className": "btn-hero",
+          "fits": true,
+          "rect": {
+            "left": 196,
+            "right": 556
+          },
+          "text": "Pedí tu presupuesto por WhatsApp",
+          "viewportWidth": 768,
+          "width": 360
+        },
+        {
+          "className": "btn-empresas",
+          "fits": true,
+          "rect": {
+            "left": 230,
+            "right": 523
+          },
+          "text": "Consultar precios mayoristas",
+          "viewportWidth": 768,
+          "width": 293
+        },
+        {
+          "className": "btn-contacto",
+          "fits": true,
+          "rect": {
+            "left": 307,
+            "right": 446
+          },
+          "text": "Iniciar chat",
+          "viewportWidth": 768,
+          "width": 138
+        }
+      ],
+      "hasHorizontalOverflow": false,
+      "heroOverlay": "rgba(244, 239, 228, 0.46)",
+      "overflowing": [
+        {
+          "className": "nav-links",
+          "display": "flex",
+          "left": 1205,
+          "right": 1505,
+          "tag": "ul",
+          "text": "Inicio Productos Empresas Beneficios Contacto Pedí tu presupuesto",
+          "width": 300
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 1237,
+          "right": 1285,
+          "tag": "li",
+          "text": "Inicio",
+          "width": 48
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 1237,
+          "right": 1285,
+          "tag": "a",
+          "text": "Inicio",
+          "width": 48
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 1237,
+          "right": 1328,
+          "tag": "li",
+          "text": "Productos",
+          "width": 91
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 1237,
+          "right": 1328,
+          "tag": "a",
+          "text": "Productos",
+          "width": 91
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 1237,
+          "right": 1326,
+          "tag": "li",
+          "text": "Empresas",
+          "width": 89
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 1237,
+          "right": 1326,
+          "tag": "a",
+          "text": "Empresas",
+          "width": 89
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 1237,
+          "right": 1329,
+          "tag": "li",
+          "text": "Beneficios",
+          "width": 92
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 1237,
+          "right": 1329,
+          "tag": "a",
+          "text": "Beneficios",
+          "width": 92
+        },
+        {
+          "className": "",
+          "display": "list-item",
+          "left": 1237,
+          "right": 1321,
+          "tag": "li",
+          "text": "Contacto",
+          "width": 84
+        },
+        {
+          "className": "",
+          "display": "inline",
+          "left": 1237,
+          "right": 1321,
+          "tag": "a",
+          "text": "Contacto",
+          "width": 84
+        },
+        {
+          "className": "nav-cta",
+          "display": "list-item",
+          "left": 1237,
+          "right": 1463,
+          "tag": "li",
+          "text": "Pedí tu presupuesto",
+          "width": 226
+        },
+        {
+          "className": "",
+          "display": "inline-block",
+          "left": 1237,
+          "right": 1463,
+          "tag": "a",
+          "text": "Pedí tu presupuesto",
+          "width": 226
+        },
+        {
+          "className": "splatter s1",
+          "display": "block",
+          "left": -80,
+          "right": 200,
+          "tag": "div",
+          "text": "",
+          "width": 280
+        },
+        {
+          "className": "splatter s2",
+          "display": "block",
+          "left": 593,
+          "right": 813,
+          "tag": "div",
+          "text": "",
+          "width": 220
+        },
+        {
+          "className": "splatter s4",
+          "display": "block",
+          "left": 563,
+          "right": 823,
+          "tag": "div",
+          "text": "",
+          "width": 260
+        },
+        {
+          "className": "splatter s3",
+          "display": "block",
+          "left": -60,
+          "right": 190,
+          "tag": "div",
+          "text": "",
+          "width": 250
+        }
+      ],
+      "productLinks": [
+        {
+          "href": "#",
+          "label": "Ver tazas en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver remeras en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver vasos en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver gorras en la tienda virtual",
+          "tag": "a"
+        }
+      ],
+      "scrollWidth": 753,
+      "videoOpacity": "1",
+      "viewportWidth": 768
+    }
+  },
+  {
+    "width": 1280,
+    "result": {
+      "buttons": [
+        {
+          "className": "",
+          "fits": false,
+          "rect": {
+            "left": 1234,
+            "right": 1378
+          },
+          "text": "Pedí tu presupuesto",
+          "viewportWidth": 1280,
+          "width": 144
+        },
+        {
+          "className": "btn-hero",
+          "fits": true,
+          "rect": {
+            "left": 452,
+            "right": 812
+          },
+          "text": "Pedí tu presupuesto por WhatsApp",
+          "viewportWidth": 1280,
+          "width": 360
+        },
+        {
+          "className": "btn-empresas",
+          "fits": true,
+          "rect": {
+            "left": 78,
+            "right": 370
+          },
+          "text": "Consultar precios mayoristas",
+          "viewportWidth": 1280,
+          "width": 293
+        },
+        {
+          "className": "btn-contacto",
+          "fits": true,
+          "rect": {
+            "left": 303,
+            "right": 442
+          },
+          "text": "Iniciar chat",
+          "viewportWidth": 1280,
+          "width": 138
+        }
+      ],
+      "hasHorizontalOverflow": false,
+      "heroOverlay": "rgba(244, 239, 228, 0.46)",
+      "overflowing": [
+        {
+          "className": "nav-cta",
+          "display": "list-item",
+          "left": 1234,
+          "right": 1378,
+          "tag": "li",
+          "text": "Pedí tu presupuesto",
+          "width": 144
+        },
+        {
+          "className": "",
+          "display": "inline-block",
+          "left": 1234,
+          "right": 1378,
+          "tag": "a",
+          "text": "Pedí tu presupuesto",
+          "width": 144
+        },
+        {
+          "className": "splatter s1",
+          "display": "block",
+          "left": -80,
+          "right": 200,
+          "tag": "div",
+          "text": "",
+          "width": 280
+        },
+        {
+          "className": "splatter s2",
+          "display": "block",
+          "left": 1105,
+          "right": 1325,
+          "tag": "div",
+          "text": "",
+          "width": 220
+        },
+        {
+          "className": "splatter s4",
+          "display": "block",
+          "left": 1075,
+          "right": 1335,
+          "tag": "div",
+          "text": "",
+          "width": 260
+        },
+        {
+          "className": "splatter s3",
+          "display": "block",
+          "left": -60,
+          "right": 190,
+          "tag": "div",
+          "text": "",
+          "width": 250
+        }
+      ],
+      "productLinks": [
+        {
+          "href": "#",
+          "label": "Ver tazas en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver remeras en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver vasos en la tienda virtual",
+          "tag": "a"
+        },
+        {
+          "href": "#",
+          "label": "Ver gorras en la tienda virtual",
+          "tag": "a"
+        }
+      ],
+      "scrollWidth": 1265,
+      "videoOpacity": "1",
+      "viewportWidth": 1280
+    }
+  }
+]
